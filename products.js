@@ -418,7 +418,7 @@ const products = [
         "category": "accessory",
         "name": "Kırmızı Tek Parça Çanta",
         "type": "Aksesuar",
-        "material": "—",
+        "material": "%50 Keten, %50 Pamuk",
         "color": "Kırmızı",
         "description": "",
         "images": [
