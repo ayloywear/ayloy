@@ -413,6 +413,18 @@ const products = [
             "20261120_112054.jpg"
         ]
     },
-    
+
+            {
+        "category": "accessory",
+        "name": "Kırmızı Tek Parça Çanta",
+        "type": "Aksesuar",
+        "material": "—",
+        "color": "Kırmızı",
+        "description": "",
+        "images": [
+            "20261205_135455.jpg",
+            "20261205_135505.jpg"
+        ]
+    },
     // Paste new products here.
 ];
